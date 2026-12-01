@@ -1,5 +1,4 @@
 # Day 2 – Java Servlet Practice
 
-Individual Servlet practice programs based on the supplied Day 2 material.
+Individual Servlet day 2 practice programs
 
-See the folders in this directory for each example.

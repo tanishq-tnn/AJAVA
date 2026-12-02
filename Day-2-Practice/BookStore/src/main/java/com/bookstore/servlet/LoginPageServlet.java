@@ -1,7 +1,6 @@
 package com.bookstore.servlet;
 
 import com.bookstore.util.StoreUtil;
-import jakarta.servlet.ServletException;
 import jakarta.servlet.http.Cookie;
 import jakarta.servlet.http.HttpServlet;
 import jakarta.servlet.http.HttpServletRequest;
@@ -27,5 +26,9 @@ public class LoginPageServlet extends HttpServlet {
         out.println("<label>Password<input type='password' name='password' required></label>");
         out.println("<label class='check'><input type='checkbox' name='remember' value='yes'> Remember my username</label>");
         out.println("<button type='submit'>Login</button></form><p class='hint'>Demo login: <b>student</b> / <b>java123</b></p></main></body></html>");
+    }
+    @Override
+    protected void doPost(HttpServletRequest req, HttpServletResponse resp) throws IOException {
+        doGet(req, resp);
     }
 }

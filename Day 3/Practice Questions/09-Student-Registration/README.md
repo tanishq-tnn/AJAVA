@@ -1,4 +1,3 @@
-# Q9 - Student Registration using JSP and Servlets
 
 Maven WAR project demonstrating JSP form submission, servlet processing, server-side validation, forwarding and a confirmation view.
 

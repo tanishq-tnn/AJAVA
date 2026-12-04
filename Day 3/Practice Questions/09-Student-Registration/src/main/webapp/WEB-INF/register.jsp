@@ -1,0 +1,5 @@
+<%@ page contentType="text/html;charset=UTF-8" %><%@ taglib prefix="c" uri="jakarta.tags.core" %><html><head><title>Student Registration</title></head><body><h1>Student Registration</h1><form method="post" action="${pageContext.request.contextPath}/register">
+Name <input name="name" value="<c:out value='${param.name}'/>" required><span style="color:red">${errors.name}</span><br>
+Email <input type="email" name="email" value="<c:out value='${param.email}'/>" required><span style="color:red">${errors.email}</span><br>
+Roll number <input name="roll" value="<c:out value='${param.roll}'/>" required><span style="color:red">${errors.roll}</span><br>
+Course <select name="course"><option value="">Choose</option><c:forEach var="c" items="${courses}"><option value="<c:out value='${c}'/>" ${param.course==c?'selected':''}><c:out value="${c}"/></option></c:forEach></select><span style="color:red">${errors.course}</span><br><button>Register</button></form></body></html>

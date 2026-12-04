@@ -1,0 +1,1 @@
+package com.school.tags;import jakarta.servlet.jsp.*;import jakarta.servlet.jsp.tagext.SimpleTagSupport;import java.io.*;public class GradeTag extends SimpleTagSupport{private int marks;public void setMarks(int m){marks=m;}public void doTag()throws JspException,IOException{String g=marks>=75?"A":marks>=60?"B":marks>=40?"C":"Fail";getJspContext().getOut().print("<b>"+g+"</b>");}}

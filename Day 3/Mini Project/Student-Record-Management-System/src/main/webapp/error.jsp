@@ -1,0 +1,1 @@
+<%@ page contentType="text/html;charset=UTF-8" isErrorPage="true" %><%@ taglib prefix="c" uri="jakarta.tags.core" %><html><body><h1>Something went wrong</h1><p>Status: ${pageContext.errorData.statusCode}</p><p><c:out value="${pageContext.exception.message}"/></p><a href="${pageContext.request.contextPath}/students">Back</a></body></html>

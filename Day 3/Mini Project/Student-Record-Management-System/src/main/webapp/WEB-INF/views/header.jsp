@@ -1,0 +1,1 @@
+<%@ page contentType="text/html;charset=UTF-8" %><html><head><title>${initParam.appTitle}</title></head><body><h1>${initParam.appTitle}</h1><p>Visitor count: ${applicationScope.visits}</p><hr><a href="${pageContext.request.contextPath}/students">Students</a> | <a href="${pageContext.request.contextPath}/students?action=new">Add student</a><hr>

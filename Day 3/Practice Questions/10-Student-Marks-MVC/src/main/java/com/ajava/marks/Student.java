@@ -1,0 +1,2 @@
+package com.ajava.marks;
+public class Student{private int id,marks;private String name,subject;public Student(){}public Student(int i,String n,String s,int m){id=i;name=n;subject=s;marks=m;}public int getId(){return id;}public void setId(int v){id=v;}public String getName(){return name;}public void setName(String v){name=v;}public String getSubject(){return subject;}public void setSubject(String v){subject=v;}public int getMarks(){return marks;}public void setMarks(int v){marks=v;}public String getResult(){return marks>=40?"Pass":"Fail";}}

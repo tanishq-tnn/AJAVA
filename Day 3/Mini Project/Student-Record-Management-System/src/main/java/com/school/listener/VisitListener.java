@@ -1,0 +1,1 @@
+package com.school.listener;import jakarta.servlet.*;public class VisitListener implements ServletContextListener{public void contextInitialized(ServletContextEvent e){e.getServletContext().setAttribute("visits",0);}}

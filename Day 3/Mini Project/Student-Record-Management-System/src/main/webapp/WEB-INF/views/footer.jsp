@@ -1,0 +1,1 @@
+<hr><footer>Student Record Management System - JSP / Servlet MVC</footer></body></html>

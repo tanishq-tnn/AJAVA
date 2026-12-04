@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A jQuery student management dashboard for adding and removing student records.">
+  <title>Student Management Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <main class="dashboard">
+    <header class="page-header">
+      <p class="eyebrow">DAY 4 · JQUERY MINI PROJECT</p>
+      <h1>Student Management Dashboard</h1>
+      <p class="subtitle">Add students, manage records and practise dynamic DOM manipulation.</p>
+    </header>
+
+    <section class="panel form-panel" aria-labelledby="form-heading">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">NEW RECORD</p>
+          <h2 id="form-heading">Add a student</h2>
+        </div>
+        <span class="step">01</span>
+      </div>
+
+      <form id="studentForm" novalidate>
+        <div class="form-grid">
+          <label class="field">
+            <span>Student name</span>
+            <input type="text" id="name" name="name" placeholder="e.g. Rahul Sharma" autocomplete="name">
+          </label>
+          <label class="field">
+            <span>Email address</span>
+            <input type="text" id="email" name="email" placeholder="e.g. rahul@example.com" autocomplete="email">
+          </label>
+        </div>
+        <div class="form-actions">
+          <button class="button button-primary" type="submit">Add student <span aria-hidden="true">+</span></button>
+          <p id="message" class="message" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </section>
+
+    <section class="panel records-panel" aria-labelledby="records-heading">
+      <div class="records-top">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">YOUR DIRECTORY</p>
+            <h2 id="records-heading">Student records</h2>
+          </div>
+          <span class="count" id="studentCount">0 students</span>
+        </div>
+        <button id="toggle" class="button button-secondary" type="button" aria-expanded="true">Hide list</button>
+      </div>
+
+      <div id="listWrapper">
+        <ul id="studentList" class="student-list" aria-label="Student records"></ul>
+        <div id="emptyState" class="empty-state">
+          <span class="empty-icon" aria-hidden="true">＋</span>
+          <h3>No students added yet</h3>
+          <p>Use the form above to create your first student record.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="page-footer">Built with HTML, CSS, JavaScript and jQuery 3.7.1</footer>
+  </main>
+</body>
+</html>

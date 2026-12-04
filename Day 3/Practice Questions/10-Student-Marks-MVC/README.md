@@ -1,4 +1,4 @@
-# Q10 - Student Marks Management using MVC
+
 
 Maven WAR application using a Servlet controller, JavaBean model and JSP/EL/JSTL views. Supports listing, adding, editing and deleting student marks. Data is stored in memory and resets when the application restarts.
 
